@@ -1,0 +1,154 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    background-color: #3b2a20;
+    text-align: center;
+    padding: 25px 30px;
+    
+}
+.logo{
+    color: #f5c16c;
+    font-family: Georgia,serif;
+    font-size: 40px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    border: 1px solid #f5c16c;
+    padding: 1px 5px;
+    border-radius: 20px;
+    margin: 0px 4px;
+
+}
+.hero{
+    background-color: #f5c16c;
+    text-align: center;
+    color: white;
+    padding: 60px 0px;
+}
+.hero-small{
+    font-style: italic;
+
+}
+.hero-title{
+    text-transform: uppercase;
+    font-family: Georgia, serif;
+    font-size: 59px;
+
+}
+.hero-text{
+    font-size: 20px ;
+    font-family: Georgia,serif ;
+    margin-bottom: 30px;
+    
+}
+.btn{
+    text-decoration: none;
+    text-transform: uppercase;
+   padding: 10px;
+   border: 1px solid white;
+   color: white;
+   border-radius: 20px;
+   background-color: black;
+   padding: 
+}
+
+#about {
+    padding: 20px;
+    text-align:center;
+}
+.section-title{
+    
+    border-bottom: 3px solid #8a6e5d;
+    max-width: 120px;
+    margin: 60px auto;
+}
+.about-text{
+    width: 900px;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 0px auto;
+}
+#menu{
+   
+    max-width:  900px;
+    max-height: 500px;
+    background-color: #9d572f;
+    margin: 0px auto;
+    overflow-x: scroll;
+}
+.card{
+    height:200px;
+    width:250px;
+    margin:20px 20px;
+    background-color: #f58c6c;
+    display:inline-block;
+    text-align: center;
+}
+.card-icon{
+    height: 75px;
+    width: 75px;
+    background-color: #9d572f;
+    font-size:40px;
+    margin: 0px auto;
+    border-radius: 50%;
+    padding-top:8px;
+    border: 4px dotted red;
+    text-align: center;
+}
+.offer{
+    text-align: center;
+    background-color: rgb(142, 143, 122);
+}
+.offer-text{
+    padding:20px 0px;
+    font-size: 20px;
+    margin: 20px;
+    border: 4px dotted white;
+}
+.reviews-box{
+    max-width: 600px;
+    max-height: 200px;
+    background-color: #f6e6d3;
+    margin: 2px auto;
+    overflow-y: scroll;
+}
+.reviews-box .review{
+    font-size:  24px;
+     border-left: 10px solid brown;
+    margin: 20px;
+
+}
+.review{
+    background-color: #f58c6c;
+    border-radius: 5%;
+}
+#contact{
+    text-align: center;
+}
+
+.info-box{
+    height: 200px;
+    width: 250px;
+    border: 1px solid red;
+    display: inline-block;
+    margin: 15px;
+    
+}
+.info-title{
+    margin-bottom: 50px;
+    margin-top: 15px;
+    font-size: 30px;
+}
+
+.footer{
+    text-align: center;
+}
